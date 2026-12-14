@@ -1,0 +1,18 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+    "arkOptions": {
+      "runtimeOnlyArkTS": {}
+    }
+  },
+  "targets": [
+    {
+      "name": "default",
+      "type": "entry"
+    },
+    {
+      "name": "ohosTest",
+      "type": "ohosTest"
+    }
+  ]
+}

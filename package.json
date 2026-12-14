@@ -1,0 +1,15 @@
+{
+  "name": "flower-arranger",
+  "version": "1.0.0",
+  "ohos": {
+    "org": "zty",
+    "buildTool": "hvigor",
+    "directoryLevel": "project"
+  },
+  "description": "花间集 · 智能插花台，HarmonyOS ArkTS 期末大作业",
+  "repository": {},
+  "license": "ISC",
+  "dependencies": {
+    "@ohos/hypium": "1.0.30"
+  }
+}

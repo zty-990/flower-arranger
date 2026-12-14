@@ -1,0 +1,28 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFF7F3F0"
+    },
+    {
+      "name": "brand_primary",
+      "value": "#FFE56B8A"
+    },
+    {
+      "name": "brand_green",
+      "value": "#FF5B8C5A"
+    },
+    {
+      "name": "canvas_bg",
+      "value": "#FFFDFBF7"
+    },
+    {
+      "name": "ink_main",
+      "value": "#FF2B2B2B"
+    },
+    {
+      "name": "ink_sub",
+      "value": "#FF7A7A7A"
+    }
+  ]
+}

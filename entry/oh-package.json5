@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "花间集插花台主模块：编辑工作台、作品管理与本地持久化",
+  "main": "",
+  "author": "zty-990",
+  "license": "ISC",
+  "dependencies": {}
+}
