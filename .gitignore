@@ -13,3 +13,4 @@
 /.preview
 /build-log.txt
 /*.log
+/push_helper.ps1
