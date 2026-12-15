@@ -31,10 +31,10 @@
       "srcPath": "./entry",
       "targets": [
         {
-          "name": "default"
-        },
-        {
-          "name": "ohosTest"
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
         }
       ]
     }
