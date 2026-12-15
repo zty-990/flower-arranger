@@ -13,14 +13,15 @@ export struct FlowerPalette {
 
   build() {
     Column({ space: 10 }) {
-      // 花材类型横滑列表
+      // 花材类型：流式网格，两行排列
       Scroll() {
-        Row({ space: 10 }) {
+        Flex({ wrap: FlexWrap.Wrap }) {
           ForEach(FLOWER_CATALOG, (meta: FlowerTypeMeta) => {
             Column({ space: 4 }) {
-              Text(meta.glyph).fontSize(26)
+              Text(meta.glyph).fontSize(24)
               Text(meta.name).fontSize(11).fontColor($r('app.color.ink_sub'))
             }
+            .margin({ left: 6, right: 6, top: 4, bottom: 4 })
             .padding({ left: 10, right: 10, top: 8, bottom: 8 })
             .borderRadius(14)
             .backgroundColor(this.selectedTypeId === meta.typeId ? '#33E56B8A' : '#F2F2F2')
@@ -28,8 +29,9 @@ export struct FlowerPalette {
           }, (meta: FlowerTypeMeta) => meta.typeId)
         }
       }
-      .scrollable(ScrollDirection.Horizontal)
+      .scrollable(ScrollDirection.Vertical)
       .width('100%')
+      .constraintSize({ maxHeight: 108 })
 
       // 配色盘
       Row({ space: 10 }) {
