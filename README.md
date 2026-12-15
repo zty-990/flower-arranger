@@ -84,7 +84,7 @@ FlowerArranger/
 
 ## 六、运行截图
 
-> 截图位于 `screenshots/` 目录。
+> 截图位于 `screenshots/` 目录。下表当前为页面结构示意，需在 DevEco Studio 编译运行模拟器或真机后，替换为真实运行截图。
 
 | 编辑工作台 | 作品库 |
 | --- | --- |
@@ -92,7 +92,7 @@ FlowerArranger/
 
 ## 七、运行录屏
 
-应用实际操作录屏见仓库根目录 `screenshots/demo-recording.mp4`（包含添加花材、拖拽编辑、保存、作品库查看与重启恢复全过程）。
+应用实际操作录屏待编译运行后补充至 `screenshots/demo-recording.mp4`，内容包含添加花材、拖拽编辑、保存、作品库查看与重启恢复全过程。
 
 ## 八、个人信息
 
