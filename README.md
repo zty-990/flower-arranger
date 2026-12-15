@@ -49,14 +49,14 @@ FlowerArranger/
 │       ├── ets/
 │       │   ├── entryability/    # 入口 Ability，初始化仓储单例
 │       │   ├── model/            # 数据模型：花材、作品、花材目录
-│       │   ├── store/           # Preferences 持久化封装
-│       │   ├── repository/       # 仓储层：业务规则与增删改查
-│       │   ├── components/         # 画布、节点、配色面板自定义组件
+│       │   ├── store/            # Preferences 持久化封装
+│       │   ├── repository/        # 仓储层：业务规则与增删改查
+│       │   ├── components/        # 画布、节点、配色面板自定义组件
 │       │   └── pages/            # Index 编辑工作台、Gallery 作品库
 │       └── resources/            # 字符串、颜色、页面路由与媒体资源
 ├── docs/
 │   └── 软件需求说明书.md
-├── screenshots/                  # 运行截图
+├── screenshots/                  # 运行截图与录屏
 └── README.md
 ```
 
@@ -84,7 +84,7 @@ FlowerArranger/
 
 ## 六、运行截图
 
-> 截图位于 `screenshots/` 目录。下表当前为页面结构示意，需在 DevEco Studio 编译运行模拟器或真机后，替换为真实运行截图。
+> 以下为 DevEco Studio 编译运行到 HarmonyOS 模拟器（API 17）后的真实运行截图，位于 `screenshots/` 目录。
 
 | 编辑工作台 | 作品库 |
 | --- | --- |
@@ -92,7 +92,7 @@ FlowerArranger/
 
 ## 七、运行录屏
 
-应用实际操作录屏待编译运行后补充至 `screenshots/demo-recording.mp4`，内容包含添加花材、拖拽编辑、保存、作品库查看与重启恢复全过程。
+操作录屏见 `screenshots/demo-recording.mp4`，演示流程：进入作品库 → 打开作品进入编辑工作台 → 添加花材 → 保存作品 → 返回作品库查看已更新的作品记录。
 
 ## 八、个人信息
 
