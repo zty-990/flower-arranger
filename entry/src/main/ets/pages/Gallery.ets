@@ -79,7 +79,7 @@ struct Gallery {
       .padding({ left: 16, right: 16, top: 14, bottom: 14 })
 
       // 作品列表
-      Scroll(ScrollDirection.Vertical) {
+      Scroll() {
         Column() {
           if (this.works.length === 0) {
             Text('暂无作品，点击「新建作品」开始插花')
@@ -132,6 +132,7 @@ struct Gallery {
         .padding({ left: 16, right: 16 })
       }
       .layoutWeight(1)
+      .scrollable(ScrollDirection.Vertical)
     }
     .width('100%')
     .height('100%')

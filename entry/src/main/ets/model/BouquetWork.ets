@@ -1,4 +1,13 @@
-import { FlowerPiece } from './FlowerPiece';
+import { FlowerPiece, FlowerPieceJson } from './FlowerPiece';
+
+/** 作品持久化结构（与 toJson 输出一一对应） */
+export interface BouquetWorkJson {
+  id: string;
+  title: string;
+  createdAt: number;
+  updatedAt: number;
+  pieces: FlowerPieceJson[];
+}
 
 /**
  * 一束插花作品（编辑对象 + 持久化单元）。
@@ -31,7 +40,7 @@ export class BouquetWork {
   }
 
   /** 序列化为可持久化对象 */
-  toJson(): Record<string, Object> {
+  toJson(): BouquetWorkJson {
     return {
       id: this.id,
       title: this.title,

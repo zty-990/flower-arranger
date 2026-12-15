@@ -6,15 +6,15 @@ import { FLOWER_CATALOG, COLOR_PALETTE, FlowerTypeMeta } from '../model/FlowerTy
  */
 @Component
 export struct FlowerPalette {
-  selectedTypeId: string = 'rose';
-  selectedColor: string = '#E56B8A';
+  @Prop selectedTypeId: string;
+  @Prop selectedColor: string;
   onSelectFlower: (typeId: string) => void = () => { };
   onSelectColor: (color: string) => void = () => { };
 
   build() {
     Column({ space: 10 }) {
       // 花材类型横滑列表
-      Scroll(ScrollDirection.Horizontal) {
+      Scroll() {
         Row({ space: 10 }) {
           ForEach(FLOWER_CATALOG, (meta: FlowerTypeMeta) => {
             Column({ space: 4 }) {

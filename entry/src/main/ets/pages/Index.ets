@@ -118,7 +118,7 @@ struct Index {
       Row({ space: 8 }) {
         Button('←')
           .onClick(() => {
-            if (router.getLength() > 1) {
+            if (Number(router.getLength()) > 1) {
               router.back();
             } else {
               this.goGallery();
@@ -137,7 +137,7 @@ struct Index {
 
       // 插花画布
       PieceCanvas({
-        pieces: this.pieces,
+        pieces: $pieces,
         selectedId: this.selectedId,
         onSelect: (id: string) => this.selectPiece(id),
         onDragPiece: this.onDragPiece,

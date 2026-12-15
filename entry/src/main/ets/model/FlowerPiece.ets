@@ -1,5 +1,16 @@
 import { findFlowerMeta, findColor } from './FlowerType';
 
+/** 花材持久化结构（与 toJson 输出一一对应） */
+export interface FlowerPieceJson {
+  id: string;
+  typeId: string;
+  color: string;
+  x: number;
+  y: number;
+  scale: number;
+  rotation: number;
+}
+
 /**
  * 画布上的一枝花材。
  * 使用 @Observed 装饰，使位置 / 颜色 / 尺寸变化能够驱动 ArkUI 界面刷新。
@@ -50,7 +61,7 @@ export class FlowerPiece {
   }
 
   /** 序列化为可持久化的普通对象 */
-  toJson(): Record<string, Object> {
+  toJson(): FlowerPieceJson {
     return {
       id: this.id,
       typeId: this.typeId,

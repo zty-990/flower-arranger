@@ -31,7 +31,7 @@ export default class EntryAbility extends UIAbility {
     // 仓储单例放入 AppStorage，供页面跨页面共享
     AppStorage.setOrCreate<WorkRepository>('repository', this.repository);
 
-    windowStage.loadContent('pages/Index', (err: { code: number; message: string }) => {
+    windowStage.loadContent('pages/Index', (err) => {
       if (err.code) {
         hilog.error(DOMAIN, TAG, '加载页面失败: %{public}s', JSON.stringify(err) ?? '');
         return;

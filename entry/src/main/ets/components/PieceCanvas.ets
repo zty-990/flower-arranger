@@ -26,7 +26,6 @@ struct PieceNode {
     .border({ width: this.selected ? 2 : 0, color: '#E56B8A' })
     .position({ x: `${this.piece.x}%`, y: `${this.piece.y}%` })
     .markAnchor({ x: '50%', y: '50%' })
-    .rotation(this.piece.rotation)
     .onClick(() => this.onTap(this.piece.id))
     .gesture(
       PanGesture({ direction: PanDirection.All, distance: 5 })
@@ -50,7 +49,7 @@ struct PieceNode {
  */
 @Component
 export struct PieceCanvas {
-  pieces: FlowerPiece[] = [];
+  @Link pieces: FlowerPiece[];
   selectedId: string = '';
   onSelect: (id: string) => void = () => { };
   onDragPiece: (id: string, dx: number, dy: number) => void = () => { };
@@ -84,7 +83,7 @@ export struct PieceCanvas {
     .backgroundColor($r('app.color.canvas_bg'))
     .borderRadius(20)
     .onAreaChange((_: Area, newArea: Area) => {
-      this.onAreaReady(newArea.width, newArea.height);
+      this.onAreaReady(Number(newArea.width), Number(newArea.height));
     })
   }
 }
